@@ -1,0 +1,4 @@
+.claude/
+.team-registry.json
+.tab-ids.json
+node_modules/

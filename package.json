@@ -1,0 +1,8 @@
+{
+  "name": "claude-team",
+  "version": "1.0.0",
+  "description": "Spawn and manage a team of Claude Code workers in tmux/iTerm2",
+  "scripts": {
+    "supervisor": "node claude-supervisor.js"
+  }
+}
